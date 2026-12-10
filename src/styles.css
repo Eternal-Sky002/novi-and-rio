@@ -1,0 +1,14 @@
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import './styles/base.css';
+@import './styles/entrance.css';
+@import './styles/common.css';
+@import './styles/header.css';
+@import './styles/quran-opening.css';
+@import './styles/hero.css';
+@import './styles/story.css';
+@import './styles/details.css';
+@import './styles/gallery.css';
+@import './styles/rsvp.css';
+@import './styles/gift.css';
+@import './styles/footer-nav.css';
+@import './styles/responsive.css';
