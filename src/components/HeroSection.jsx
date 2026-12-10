@@ -3,7 +3,6 @@ import { Icon } from './Icons.jsx';
 export default function HeroSection() {
   return (
     <section className="hero" id="home">
-      <div className="hero-noise" aria-hidden="true" />
       <div className="hero-copy">
         <p className="eyebrow"><span className="eyebrow-line" /> PLAYER 01 + PLAYER 02</p>
         <h1>THE NEXT<br /><em>LEVEL</em> IS<br />TOGETHER<span className="period">.</span></h1>
