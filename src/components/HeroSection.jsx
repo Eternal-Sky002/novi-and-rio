@@ -25,7 +25,7 @@ export default function HeroSection() {
         <Icon name="flower2" className="gamepad-sprinkle hero-gamepad-two" />
         <figure className="hero-photo-secondary">
           <img
-            src="/photos/frame_kecil.jpg"
+            src="/photos/frame_kecil.JPG"
           />
         </figure>
         <div className="hero-photo pixel-frame">

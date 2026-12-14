@@ -11,7 +11,7 @@ export default function StorySection() {
             <div className="couple-photo-clip">
               <img
                 className="couple-photo couple-photo-bride"
-                src="/photos/wanita.jpg"
+                src="/photos/wanita.JPG"
                 alt="Foto mempelai wanita"
                 loading="lazy"
               />
