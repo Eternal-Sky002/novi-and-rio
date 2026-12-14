@@ -22,7 +22,6 @@ export default function HeroSection() {
         <Icon name="flower1" className="hero-spark spark-one" />
         <Icon name="flower2" className="hero-spark spark-two" />
         <Icon name="flower1" className="gamepad-sprinkle hero-gamepad-one" />
-        <Icon name="flower2" className="gamepad-sprinkle hero-gamepad-two" />
         <figure className="hero-photo-secondary">
           <img
             src="/photos/frame_kecil.JPG"
