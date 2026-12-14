@@ -24,13 +24,13 @@ export default function GameEntrance({ recipientName, isEntering, onEnter }) {
           <span className="entrance-orbit entrance-orbit-two" />
           <img
             className="entrance-anime"
-            src="/photos/entrance.JPG"
+            src="/photos/entrance.jpg"
             alt=""
           />
           <Icon name="flower2" className="entrance-spark entrance-spark-one" />
           <Icon name="heart-fill" className="entrance-spark entrance-spark-two" />
         </div>
-        <p className="entrance-recipient">UNTUK {recipientName}</p>
+        <p className="entrance-recipient">KEPADA Yth. BAPAK/IBU/SAUDARA/I {recipientName}</p>
         <p className="entrance-overline">NOVI <span>+</span> RIO</p>
         <h1 id="entrance-title" className="entrance-title">The next level<br /><em>starts here.</em></h1>
         <button className="entrance-button" type="button" disabled={isEntering} onClick={onEnter}>

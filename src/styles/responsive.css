@@ -84,7 +84,7 @@
   .back-top { font-size: 6px; }
   .entrance-frame { padding: 29px 20px 25px; }
   .entrance-art { width: 188px; height: 188px; margin: 21px auto 16px; }
-  .entrance-anime { width: 126px; height: 126px; }
+  .entrance-anime { width: 126px; height: 126px; scale: 1; }
   .entrance-corner { font-size: 6px; }
   .entrance-corner-top { top: 11px; left: 12px; }
   .entrance-corner-bottom { right: 12px; bottom: 11px; }

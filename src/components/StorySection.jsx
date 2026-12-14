@@ -11,7 +11,7 @@ export default function StorySection() {
             <div className="couple-photo-clip">
               <img
                 className="couple-photo couple-photo-bride"
-                src="/photos/wanita.JPG"
+                src="/photos/wanita.jpg"
                 alt="Foto mempelai wanita"
                 loading="lazy"
               />
@@ -19,7 +19,7 @@ export default function StorySection() {
           </div>
           <p className="couple-role">MEMPELAI WANITA</p>
           <h3>Novielia Alfianita, A.Md.</h3>
-          <p className="couple-family">Putri tunggal dari Bapak Bambang dan Ibu Sri</p>
+          <p className="couple-family">Putri tunggal dari Bapak Bambang dan Ibu Sri K.</p>
           <a className="couple-instagram" href="https://www.instagram.com/novielialfnt/" target="_blank" rel="noreferrer">
             @novielialfnt <Icon name="arrow-up-right" />
           </a>
