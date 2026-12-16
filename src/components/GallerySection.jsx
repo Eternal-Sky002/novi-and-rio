@@ -2,16 +2,16 @@ import { useEffect, useRef, useState } from 'react';
 import { Icon } from './Icons.jsx';
 
 const PHOTOS = [
-  { src: '/photos/gallery_1.webp' },
-  { src: '/photos/gallery_2.webp' },
-  { src: '/photos/gallery_3.webp' },
-  { src: '/photos/gallery_4.webp' },
-  { src: '/photos/gallery_5.webp' },
-  { src: '/photos/gallery_6.webp' },
-  { src: '/photos/gallery_7.webp' },
-  { src: '/photos/gallery_8.webp' },
-  { src: '/photos/gallery_9.webp' },
-  { src: '/photos/gallery_10.webp' }
+  { src: '/photos/gallery_1.JPG' },
+  { src: '/photos/gallery_2.JPG' },
+  { src: '/photos/gallery_3.JPG' },
+  { src: '/photos/gallery_4.JPG' },
+  { src: '/photos/gallery_5.JPG' },
+  { src: '/photos/gallery_6.JPG' },
+  { src: '/photos/gallery_7.JPG' },
+  { src: '/photos/gallery_8.JPG' },
+  { src: '/photos/gallery_9.JPG' },
+  { src: '/photos/gallery_10.JPG' }
 ];
 
 export default function GallerySection() {
