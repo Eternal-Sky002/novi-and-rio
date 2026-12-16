@@ -12,7 +12,7 @@ export default function HeroSection() {
         </a>
         <figure className="hero-copy-photo">
           <img
-            src="/photos/hero.JPG"
+            src="/photos/hero.webp"
           />
         </figure>
         <p className="hero-date"><span className="status-dot" /> 9 JANUARI 2027 <span className="date-divider">/</span> MALANG, INDONESIA</p>
@@ -24,12 +24,12 @@ export default function HeroSection() {
         <Icon name="flower1" className="gamepad-sprinkle hero-gamepad-one" />
         <figure className="hero-photo-secondary">
           <img
-            src="/photos/frame_kecil.JPG"
+            src="/photos/frame_kecil.webp"
           />
         </figure>
         <div className="hero-photo pixel-frame">
           <img
-            src="/photos/frame.JPG"
+            src="/photos/frame.webp"
           />
         </div>
         <div className="hero-side-note">A LOVE STORY IN GAME &amp; REAL LIFE <Icon name="flower1" /></div>
